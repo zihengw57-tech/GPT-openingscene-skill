@@ -1,0 +1,13 @@
+interface:
+  display_name: GPT 对话片头
+  short_description: 说「加个 GPT 片头」，根据本次视频改写两轮聊天，点击文件后无缝接上完整正片
+  default_prompt: 请用 $add-gpt-intro 给刚做好的视频加个 GPT 片头，按这次的创作对话改写气泡和片名，接上完整正片。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
